@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelAayush — Developer Portfolio</title>
+    <meta name="description" content="Personal developer portfolio of PixelAayush: Web Developer, FlaggerHost Founder, CS Student, and Tech Enthusiast from Nepal." />
+    <meta property="og:title" content="PixelAayush — Developer Portfolio" />
+    <meta property="og:description" content="Personal developer portfolio of PixelAayush: Web Developer, FlaggerHost Founder, CS Student, and Tech Enthusiast from Nepal." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/loog_ca76ee17.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        if (localStorage.getItem('pixelaayush-theme') === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#F7F6FB] text-[#09090D] dark:bg-[#09090D] dark:text-white antialiased selection:bg-[#A855F7]/25 selection:text-[#09090D] dark:selection:text-white overflow-x-hidden transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

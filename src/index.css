@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "Silkscreen", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #F7F6FB;
+    color: #09090D;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  html.dark {
+    background-color: #09090D;
+    color: #FFFFFF;
+  }
+
+  /* Respect user motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle voxel grid background pattern for selective architectural framing */
+.bg-voxel-grid {
+  background-image:
+    linear-gradient(to right, rgba(126, 34, 206, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(126, 34, 206, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.dark .bg-voxel-grid {
+  background-image:
+    linear-gradient(to right, rgba(196, 161, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(196, 161, 255, 0.045) 1px, transparent 1px);
+}
+
+/* Subtle theme-aware scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1EEF8;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4C8EA;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7E22CE;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #09090D;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #271E36;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #A855F7;
+}

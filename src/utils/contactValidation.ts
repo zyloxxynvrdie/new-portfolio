@@ -113,6 +113,16 @@ export function buildMailtoHref(
   return `mailto:${encodeURIComponent(safeRecipient)}?subject=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(bodyText)}`;
 }
 
+export function buildGmailComposeHref(
+  recipientEmail: string,
+  payload: { name: string; email: string; subject: string; message: string },
+): string {
+  const safeRecipient = sanitizeSingleLine(recipientEmail);
+  const subjectText = `[Portfolio] ${sanitizeSingleLine(payload.subject)}`;
+  const bodyText = `From: ${sanitizeSingleLine(payload.name)} (${sanitizeSingleLine(payload.email)})\n\n${sanitizeMultiline(payload.message)}`;
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(safeRecipient)}&su=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(bodyText)}`;
+}
+
 export interface RateLimitEntry {
   count: number;
   resetAt: number;

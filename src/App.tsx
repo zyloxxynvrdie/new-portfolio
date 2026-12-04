@@ -193,7 +193,7 @@ export default function App() {
   return (
     <div
       ref={mainRef}
-      className="min-h-screen bg-[#F7F6FB] dark:bg-[#09090D] text-[#09090D] dark:text-white transition-colors duration-300"
+      className="min-h-screen bg-[#F8FAFC] dark:bg-[#07090D] text-[#090D16] dark:text-[#F8FAFC] transition-colors duration-300"
     >
       {showIntro && <IntroLoader onComplete={handleIntroComplete} />}
 
@@ -237,7 +237,7 @@ export default function App() {
           type="button"
           onClick={handleBackToTop}
           aria-label="Back to top"
-          className="fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-300 dark:border-[#A855F7]/40 bg-white/95 dark:bg-[#120E1A]/95 text-[#7E22CE] dark:text-[#C4A1FF] shadow-lg backdrop-blur-md transition-colors hover:border-[#7E22CE] dark:hover:border-[#A855F7] hover:bg-[#F3F0FA] dark:hover:bg-[#171020] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A855F7]"
+          className="fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-300 dark:border-[#3B82F6]/40 bg-white/95 dark:bg-[#10141D]/95 text-[#1D4ED8] dark:text-[#60A5FA] shadow-lg backdrop-blur-md transition-colors hover:border-[#1D4ED8] dark:hover:border-[#3B82F6] hover:bg-[#EFF6FF] dark:hover:bg-[#151B26] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
         >
           <ArrowUp className="h-4 w-4" aria-hidden="true" />
         </button>

@@ -2,22 +2,26 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-pixel: "Silkscreen", ui-monospace, monospace;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {
   html {
-    background-color: #F7F6FB;
-    color: #09090D;
+    background-color: #F8FAFC;
+    color: #090D16;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
   }
 
   html.dark {
-    background-color: #09090D;
-    color: #FFFFFF;
+    background-color: #07090D;
+    color: #F8FAFC;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
   }
 
   /* Respect user motion preferences */
@@ -35,18 +39,18 @@
   }
 }
 
-/* Subtle voxel grid background pattern for selective architectural framing */
-.bg-voxel-grid {
+/* Crisp architectural dot/grid texture for selective hero framing */
+.bg-studio-grid {
   background-image:
-    linear-gradient(to right, rgba(126, 34, 206, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(126, 34, 206, 0.06) 1px, transparent 1px);
-  background-size: 32px 32px;
+    linear-gradient(to right, rgba(37, 99, 235, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.055) 1px, transparent 1px);
+  background-size: 36px 36px;
 }
 
-.dark .bg-voxel-grid {
+.dark .bg-studio-grid {
   background-image:
-    linear-gradient(to right, rgba(196, 161, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(196, 161, 255, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(96, 165, 250, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.045) 1px, transparent 1px);
 }
 
 /* Subtle theme-aware scrollbar */
@@ -54,22 +58,38 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #F1EEF8;
+  background: #F1F5F9;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D4C8EA;
+  background: #CBD5E1;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #7E22CE;
+  background: #1D4ED8;
 }
 
 .dark ::-webkit-scrollbar-track {
-  background: #09090D;
+  background: #07090D;
 }
 .dark ::-webkit-scrollbar-thumb {
-  background: #271E36;
+  background: #1E293B;
 }
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: #A855F7;
+  background: #3B82F6;
 }
+
+/* Tactile architectural 3D icon plate */
+.icon-3d-plate {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 4px 12px -2px rgba(15, 23, 42, 0.08),
+    0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.dark .icon-3d-plate {
+  box-shadow:
+    inset 0 1px 0 rgba(147, 197, 253, 0.14),
+    0 8px 18px -4px rgba(0, 0, 0, 0.65),
+    0 1px 2px rgba(0, 0, 0, 0.5);
+}
+

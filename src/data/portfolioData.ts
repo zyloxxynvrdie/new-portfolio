@@ -4,7 +4,7 @@ export const PERSONAL_INFO = {
   brandName: 'PixelAayush',
   brandLogo: '/assets/aistudio/loog_ca76ee17.jpg',
   location: 'Nepal',
-  contactEmailPlaceholder: 'contact@pixelaayush.example',
+  contactEmail: 'pixelaayush@gmail.com',
   heroHeading: 'Building Digital Experiences That Stand Out.',
   heroIntro:
     "Hey, I'm PixelAayush — a Web Developer, Hosting Owner, and Technology Enthusiast from Nepal.",
@@ -27,8 +27,8 @@ export const PERSONAL_INFO = {
     "I'm also involved in the gaming community and Minecraft server hosting industry, where I work on hosting services, gaming communities, and web-based projects.",
     'My goal is to continuously improve my development skills, build meaningful products, and establish myself in the technology industry.',
   ],
-  profileImage: '/src/assets/images/profile_pixel_developer_1796285205054.jpg',
-  profileAlt: 'Stylized dark studio illustration of PixelAayush working at a dual-monitor coding desk',
+  profileImage: '/src/assets/images/profile_studio_cobalt_1796369273729.jpg',
+  profileAlt: 'Dark studio workstation of PixelAayush with dual monitors and cobalt blue rim lighting',
 };
 
 export interface SkillCategory {
@@ -82,8 +82,8 @@ export const PROJECTS: ProjectItem[] = [
       'Clean service storefront and client-friendly technical workflow',
       'Ongoing brand development and infrastructure operations',
     ],
-    image: '/src/assets/images/project_flaggerhost_1796285206584.jpg',
-    imageAlt: 'Obsidian server rack with glowing purple voxel data blocks representing FlaggerHost',
+    image: '/src/assets/images/project_flaggerhost_cobalt_1796369273500.jpg',
+    imageAlt: 'Matte black cloud server blades and cubic voxel storage modules with cobalt blue LED highlights representing FlaggerHost',
   },
   {
     id: 'astrixra',
@@ -101,8 +101,8 @@ export const PROJECTS: ProjectItem[] = [
       'Community utility features designed for active Discord servers',
       'Modular command structure built for maintainability',
     ],
-    image: '/src/assets/images/project_astrixra_1796285206861.jpg',
-    imageAlt: 'Interconnected purple geometric command nodes representing the Astrixra Discord bot',
+    image: '/src/assets/images/project_astrixra_cobalt_1796369275261.jpg',
+    imageAlt: 'Interconnected frosted glass hexagonal nodes linked by cobalt optical filaments representing Astrixra',
   },
   {
     id: 'flagger-esports-manager',
@@ -120,8 +120,8 @@ export const PROJECTS: ProjectItem[] = [
       'Organizer-first dashboard concept for running competitive events',
       'Built around clean data states for teams and results',
     ],
-    image: '/src/assets/images/project_flagger_esports_1796285208776.jpg',
-    imageAlt: 'Minimalist dark esports tournament bracket topology in purple lighting',
+    image: '/src/assets/images/project_esports_cobalt_1796369275605.jpg',
+    imageAlt: 'Minimalist carbon and cobalt glass tournament bracket topology representing Flagger Esports Manager',
   },
   {
     id: 'pasalpage',
@@ -139,8 +139,8 @@ export const PROJECTS: ProjectItem[] = [
       'Clean product showcase and direct contact structure',
       'Focused on lightweight performance for everyday connections',
     ],
-    image: '/src/assets/images/project_pasalpage_1796285208174.jpg',
-    imageAlt: 'Modular dark storefront interface tiles over subtle Himalayan silhouettes for PasalPage',
+    image: '/src/assets/images/project_pasalpage_cobalt_1796369275595.jpg',
+    imageAlt: 'Frosted glass storefront tiles with cobalt accent frames over dark Himalayan silhouettes for PasalPage',
   },
   {
     id: 'pixelclips-ai',
@@ -158,8 +158,8 @@ export const PROJECTS: ProjectItem[] = [
       'Streamlined review flow from raw VOD to shareable clip candidates',
       'Crafted for gaming creators and highlight editors',
     ],
-    image: '/src/assets/images/project_pixelclips_ai_1796285208991.jpg',
-    imageAlt: 'Glowing purple digital video waveform timeline representing PixelClips AI',
+    image: '/src/assets/images/project_pixelclips_cobalt_1796369276307.jpg',
+    imageAlt: 'Luminous cobalt blue waveform timeline bars over brushed dark aluminum representing PixelClips AI',
   },
 ];
 
@@ -280,8 +280,8 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
     id: 'discord',
     label: 'Discord',
-    handle: 'discord.gg/WbzTUTuy9B',
-    href: 'https://discord.gg/WbzTUTuy9B',
+    handle: 'discord.com/users/1033034899470430268',
+    href: 'https://discord.com/users/1033034899470430268',
     isPlaceholder: false,
   },
   {

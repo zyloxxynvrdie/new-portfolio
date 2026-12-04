@@ -79,18 +79,18 @@ export default function IntroLoader({ onComplete }: IntroLoaderProps) {
       role="dialog"
       aria-modal="true"
       aria-label="PixelAayush intro screen"
-      className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#F7F6FB] dark:bg-[#09090D] px-6 bg-voxel-grid transition-colors duration-300"
+      className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#F8FAFC] dark:bg-[#07090D] px-6 bg-studio-grid transition-colors duration-300"
     >
-      {/* Subtle minimal voxel particles */}
+      {/* Subtle architectural geometric accents */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute left-[18%] top-[24%] h-2.5 w-2.5 rounded-[2px] bg-[#7E22CE]/25 dark:bg-[#A855F7]/35" />
-        <div className="absolute right-[22%] top-[30%] h-2 w-2 rounded-[2px] bg-[#9333EA]/20 dark:bg-[#C4A1FF]/30" />
-        <div className="absolute left-[28%] bottom-[26%] h-2 w-2 rounded-[2px] bg-[#9333EA]/20 dark:bg-[#C4A1FF]/25" />
-        <div className="absolute right-[19%] bottom-[24%] h-3 w-3 rounded-[2px] bg-[#7E22CE]/25 dark:bg-[#A855F7]/30" />
+        <div className="absolute left-[18%] top-[24%] h-2.5 w-2.5 rounded-[2px] bg-[#1D4ED8]/20 dark:bg-[#3B82F6]/35" />
+        <div className="absolute right-[22%] top-[30%] h-2 w-2 rounded-[2px] bg-[#2563EB]/20 dark:bg-[#60A5FA]/30" />
+        <div className="absolute left-[28%] bottom-[26%] h-2 w-2 rounded-[2px] bg-[#2563EB]/20 dark:bg-[#60A5FA]/25" />
+        <div className="absolute right-[19%] bottom-[24%] h-3 w-3 rounded-[2px] bg-[#1D4ED8]/20 dark:bg-[#3B82F6]/30" />
       </div>
 
       <div ref={titleRef} className="relative z-10 flex w-full max-w-sm flex-col items-center text-center">
-        <div className="mb-5 h-16 w-16 overflow-hidden rounded-2xl border border-zinc-200 dark:border-[#A855F7]/40 bg-white dark:bg-[#171020] shadow-md">
+        <div className="mb-5 h-16 w-16 overflow-hidden rounded-2xl border border-slate-200 dark:border-[#3B82F6]/40 bg-white dark:bg-[#10141D] shadow-md">
           {!logoError ? (
             <img
               src={PERSONAL_INFO.brandLogo}
@@ -99,33 +99,33 @@ export default function IntroLoader({ onComplete }: IntroLoaderProps) {
               className="h-full w-full object-cover"
             />
           ) : (
-            <div className="flex h-full w-full items-center justify-center font-pixel text-lg font-bold text-[#7E22CE] dark:text-[#C4A1FF]">
+            <div className="flex h-full w-full items-center justify-center font-display text-lg font-bold text-[#1D4ED8] dark:text-[#60A5FA]">
               PA
             </div>
           )}
         </div>
 
-        <p className="font-pixel text-xl tracking-wide text-[#09090D] dark:text-white sm:text-2xl">
-          Pixel<span className="text-[#7E22CE] dark:text-[#A855F7]">Aayush</span>
+        <p className="font-display text-2xl font-bold tracking-tight text-[#090D16] dark:text-[#F8FAFC] sm:text-3xl">
+          Pixel<span className="text-[#1D4ED8] dark:text-[#3B82F6]">Aayush</span>
         </p>
-        <p className="mt-2 text-xs text-[#52525B] dark:text-[#A1A1AA]">
+        <p className="mt-2 text-xs text-[#475569] dark:text-[#94A3B8]">
           Web Developer · FlaggerHost Founder · Nepal
         </p>
 
         <div
           aria-hidden="true"
-          className="mt-7 h-1 w-full overflow-hidden rounded-full bg-zinc-200 dark:bg-white/10"
+          className="mt-7 h-1 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-white/10"
         >
           <div
             ref={barRef}
-            className="h-full w-full origin-left bg-gradient-to-r from-[#7E22CE] to-[#A855F7] dark:from-[#A855F7] dark:to-[#C4A1FF]"
+            className="h-full w-full origin-left bg-gradient-to-r from-[#1D4ED8] to-[#0EA5E9] dark:from-[#3B82F6] dark:to-[#60A5FA]"
           />
         </div>
 
         <button
           type="button"
           onClick={handleDismiss}
-          className="mt-7 rounded-lg border border-zinc-300 dark:border-white/15 bg-white dark:bg-[#171020]/70 px-4 py-2 text-xs font-medium text-[#7E22CE] dark:text-[#C4A1FF] transition-colors hover:border-[#7E22CE] dark:hover:border-[#A855F7] hover:text-[#09090D] dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A855F7]"
+          className="mt-7 rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-[#10141D] px-4 py-2 text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA] transition-colors hover:border-[#1D4ED8] dark:hover:border-[#3B82F6] hover:text-[#090D16] dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
         >
           Skip Intro
         </button>

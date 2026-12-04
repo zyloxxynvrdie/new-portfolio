@@ -32,11 +32,11 @@ function ProjectThumbnail({ project }: { project: ProjectItem }) {
 
   if (hasError) {
     return (
-      <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#171020] to-[#09090D] p-6 text-center">
-        <span className="font-pixel text-base text-[#C4A1FF]">
+      <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#10141D] to-[#07090D] p-6 text-center">
+        <span className="font-display text-base font-bold text-[#60A5FA]">
           {project.title}
         </span>
-        <span className="mt-1 text-xs text-[#A1A1AA]">{project.category}</span>
+        <span className="mt-1 text-xs text-[#94A3B8]">{project.category}</span>
       </div>
     );
   }
@@ -159,18 +159,18 @@ export default function ProjectsSection({
   return (
     <section
       id="projects"
-      className="border-b border-zinc-200 dark:border-white/10 bg-white dark:bg-[#09090D] py-20 sm:py-24 transition-colors duration-300"
+      className="border-b border-slate-200 dark:border-white/10 bg-white dark:bg-[#0B0E14] py-20 sm:py-24 transition-colors duration-300"
     >
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
         <div className="gsap-reveal mb-6 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
-            <p className="font-pixel text-xs tracking-wider text-[#7E22CE] dark:text-[#C4A1FF]">
-              SELECTED WORK
+            <p className="font-mono text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA]">
+              03 · Selected Work
             </p>
-            <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight text-[#09090D] dark:text-white sm:text-4xl">
+            <h2 className="mt-3 text-balance font-display text-3xl font-bold tracking-tight text-[#090D16] dark:text-[#F8FAFC] sm:text-4xl">
               Featured Projects
             </h2>
-            <p className="mt-3 text-sm text-[#52525B] dark:text-[#A1A1AA] sm:text-base">
+            <p className="mt-3 text-sm text-[#475569] dark:text-[#94A3B8] sm:text-base">
               Filter by category, search by keyword, or select a technology from
               above to inspect specific builds.
             </p>
@@ -180,7 +180,7 @@ export default function ProjectsSection({
           <div
             role="group"
             aria-label="Filter projects by category"
-            className="inline-flex w-fit flex-wrap items-center gap-1 rounded-xl border border-zinc-200 dark:border-white/10 bg-[#F7F6FB] dark:bg-[#120E1A] p-1"
+            className="inline-flex w-fit flex-wrap items-center gap-1 rounded-xl border border-slate-200 dark:border-white/10 bg-[#F8FAFC] dark:bg-[#10141D] p-1"
           >
             {FILTER_OPTIONS.map((option) => {
               const isSelected = filter === option.key;
@@ -191,10 +191,10 @@ export default function ProjectsSection({
                   type="button"
                   aria-pressed={isSelected}
                   onClick={() => handleFilterChange(option.key)}
-                  className={`rounded-lg px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A855F7] ${
+                  className={`rounded-lg px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6] ${
                     isSelected
-                      ? 'bg-[#7E22CE] dark:bg-[#A855F7] text-white shadow-sm'
-                      : 'text-[#52525B] dark:text-[#A1A1AA] hover:text-[#09090D] dark:hover:text-white'
+                      ? 'bg-[#1D4ED8] dark:bg-[#2563EB] text-white shadow-sm'
+                      : 'text-[#475569] dark:text-[#94A3B8] hover:text-[#090D16] dark:hover:text-white'
                   }`}
                 >
                   {option.label}{' '}
@@ -211,7 +211,7 @@ export default function ProjectsSection({
         <div className="mb-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="relative w-full sm:max-w-sm">
             <Search
-              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#52525B] dark:text-[#A1A1AA]"
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#475569] dark:text-[#94A3B8]"
               aria-hidden="true"
             />
             <input
@@ -221,26 +221,26 @@ export default function ProjectsSection({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search projects or stack..."
               aria-label="Search projects or stack"
-              className="w-full rounded-xl border border-zinc-200 dark:border-white/10 bg-[#F7F6FB] dark:bg-[#120E1A] py-2.5 pl-10 pr-9 text-sm text-[#09090D] dark:text-white placeholder:text-zinc-400 dark:placeholder:text-white/35 focus:border-[#7E22CE] dark:focus:border-[#A855F7] focus:outline-none focus:ring-2 focus:ring-[#A855F7]/30"
+              className="w-full rounded-xl border border-slate-200 dark:border-white/10 bg-[#F8FAFC] dark:bg-[#10141D] py-2.5 pl-10 pr-9 text-sm text-[#090D16] dark:text-[#F8FAFC] placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:border-[#1D4ED8] dark:focus:border-[#3B82F6] focus:outline-none focus:ring-2 focus:ring-[#3B82F6]/30"
             />
             {searchQuery.length > 0 && (
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
                 aria-label="Clear project search"
-                className="absolute right-2.5 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-md text-[#52525B] dark:text-[#A1A1AA] hover:text-[#09090D] dark:hover:text-white"
+                className="absolute right-2.5 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-md text-[#475569] dark:text-[#94A3B8] hover:text-[#090D16] dark:hover:text-white"
               >
                 <X className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 text-xs text-[#52525B] dark:text-[#A1A1AA]">
+          <div className="flex flex-wrap items-center gap-3 text-xs text-[#475569] dark:text-[#94A3B8]">
             {selectedTech && (
-              <div className="inline-flex items-center gap-2 rounded-lg border border-[#7E22CE]/35 dark:border-[#A855F7]/40 bg-[#F3F0FA] dark:bg-[#171020] px-3 py-1.5 text-[#09090D] dark:text-white">
+              <div className="inline-flex items-center gap-2 rounded-lg border border-[#1D4ED8]/35 dark:border-[#3B82F6]/40 bg-[#EFF6FF] dark:bg-[#172554]/50 px-3 py-1.5 text-[#090D16] dark:text-[#F8FAFC]">
                 <span>
                   Technology:{' '}
-                  <strong className="font-mono text-[#7E22CE] dark:text-[#C4A1FF]">
+                  <strong className="font-mono text-[#1D4ED8] dark:text-[#60A5FA]">
                     {selectedTech}
                   </strong>
                 </span>
@@ -248,7 +248,7 @@ export default function ProjectsSection({
                   type="button"
                   onClick={() => onClearTech?.()}
                   aria-label={`Clear ${selectedTech} technology filter`}
-                  className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[11px] font-medium text-[#52525B] dark:text-[#A1A1AA] hover:text-[#09090D] dark:hover:text-white"
+                  className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[11px] font-medium text-[#475569] dark:text-[#94A3B8] hover:text-[#090D16] dark:hover:text-white"
                 >
                   <X className="h-3 w-3" aria-hidden="true" />
                   <span>Clear</span>
@@ -264,18 +264,18 @@ export default function ProjectsSection({
 
         {/* Project Cards Grid or Empty State */}
         {visibleProjects.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-zinc-300 dark:border-white/15 bg-[#F7F6FB] dark:bg-[#120E1A] p-12 text-center">
-            <p className="text-base font-semibold text-[#09090D] dark:text-white">
+          <div className="rounded-2xl border border-dashed border-slate-300 dark:border-white/15 bg-[#F8FAFC] dark:bg-[#10141D] p-12 text-center">
+            <p className="font-display text-base font-semibold text-[#090D16] dark:text-[#F8FAFC]">
               No projects match your current filters.
             </p>
-            <p className="mt-2 text-sm text-[#52525B] dark:text-[#A1A1AA]">
+            <p className="mt-2 text-sm text-[#475569] dark:text-[#94A3B8]">
               Try clearing your search term, category filter, or selected technology.
             </p>
             {hasActiveFilters && (
               <button
                 type="button"
                 onClick={handleResetFilters}
-                className="mt-5 inline-flex min-h-[40px] items-center gap-2 rounded-lg bg-[#7E22CE] dark:bg-[#A855F7] px-5 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#6B21A8] dark:hover:bg-[#9333EA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A855F7]"
+                className="mt-5 inline-flex min-h-[40px] items-center gap-2 rounded-lg bg-[#1D4ED8] dark:bg-[#2563EB] px-5 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#1E40AF] dark:hover:bg-[#3B82F6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
               >
                 Reset Filters
               </button>
@@ -292,20 +292,20 @@ export default function ProjectsSection({
               return (
                 <article
                   key={project.id}
-                  className={`project-card group flex flex-col overflow-hidden rounded-2xl border border-zinc-200 dark:border-white/10 bg-[#F7F6FB] dark:bg-[#120E1A] transition-colors duration-200 hover:border-[#7E22CE]/50 dark:hover:border-[#A855F7]/50 ${
+                  className={`project-card group flex flex-col overflow-hidden rounded-2xl border border-slate-200 dark:border-white/10 bg-[#F8FAFC] dark:bg-[#10141D] transition-colors duration-200 hover:border-[#2563EB]/50 dark:hover:border-[#3B82F6]/50 ${
                     isLeadCard ? 'md:col-span-2 md:grid md:grid-cols-12' : ''
                   }`}
                 >
                   {/* Thumbnail */}
                   <div
-                    className={`relative aspect-[4/3] overflow-hidden bg-[#171020] ${
+                    className={`relative aspect-[4/3] overflow-hidden bg-[#10141D] ${
                       isLeadCard ? 'md:col-span-6 md:aspect-auto md:min-h-[320px]' : ''
                     }`}
                   >
                     <ProjectThumbnail project={project} />
                     <div
                       aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 dark:from-[#120E1A]/60 via-transparent to-transparent"
+                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 dark:from-[#10141D]/60 via-transparent to-transparent"
                     />
                   </div>
 
@@ -321,45 +321,45 @@ export default function ProjectsSection({
                         <span
                           className={
                             project.status === 'ongoing'
-                              ? 'font-semibold text-[#7E22CE] dark:text-[#C4A1FF]'
-                              : 'font-medium text-[#52525B] dark:text-[#A1A1AA]'
+                              ? 'font-semibold text-[#1D4ED8] dark:text-[#60A5FA]'
+                              : 'font-medium text-[#475569] dark:text-[#94A3B8]'
                           }
                         >
                           {getProjectStatusLabel(project.status)}
                         </span>
-                        <span aria-hidden="true" className="text-zinc-300 dark:text-white/25">
+                        <span aria-hidden="true" className="text-slate-300 dark:text-white/25">
                           ·
                         </span>
-                        <span className="text-[#52525B] dark:text-[#A1A1AA]">
+                        <span className="text-[#475569] dark:text-[#94A3B8]">
                           {project.galleryCategory}
                         </span>
-                        <span aria-hidden="true" className="text-zinc-300 dark:text-white/25">
+                        <span aria-hidden="true" className="text-slate-300 dark:text-white/25">
                           ·
                         </span>
-                        <span className="text-[#52525B] dark:text-[#A1A1AA]">
+                        <span className="text-[#475569] dark:text-[#94A3B8]">
                           {project.category}
                         </span>
                       </div>
 
-                      <h3 className="mt-2.5 text-xl font-bold tracking-tight text-[#09090D] dark:text-white sm:text-2xl">
+                      <h3 className="mt-2.5 font-display text-xl font-bold tracking-tight text-[#090D16] dark:text-[#F8FAFC] sm:text-2xl">
                         {project.title}
                       </h3>
 
-                      <p className="mt-3 text-sm leading-relaxed text-[#52525B] dark:text-[#A1A1AA]">
+                      <p className="mt-3 text-sm leading-relaxed text-[#475569] dark:text-[#94A3B8]">
                         {project.summary}
                       </p>
 
-                      <p className="mt-4 font-mono text-xs font-medium text-[#7E22CE] dark:text-[#C4A1FF]/90">
+                      <p className="mt-4 font-mono text-xs font-medium text-[#1D4ED8] dark:text-[#60A5FA]/90">
                         {project.stack.join(' · ')}
                       </p>
                     </div>
 
                     {/* Card Footer Buttons */}
-                    <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-zinc-200 dark:border-white/10 pt-5">
+                    <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-200 dark:border-white/10 pt-5">
                       <button
                         type="button"
                         onClick={() => setSelectedProject(project)}
-                        className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-[#7E22CE] dark:bg-[#A855F7] px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#6B21A8] dark:hover:bg-[#9333EA] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A855F7]"
+                        className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg bg-[#1D4ED8] dark:bg-[#2563EB] px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#1E40AF] dark:hover:bg-[#3B82F6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
                       >
                         <span>View Project</span>
                         <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -370,9 +370,9 @@ export default function ProjectsSection({
                           href={project.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-zinc-300 dark:border-white/15 bg-white dark:bg-[#171020] px-4 py-2 text-xs font-medium text-[#09090D] dark:text-white whitespace-nowrap shrink-0 transition-colors hover:border-[#7E22CE] dark:hover:border-[#A855F7]"
+                          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-slate-300 dark:border-white/15 bg-white dark:bg-[#151B26] px-4 py-2 text-xs font-medium text-[#090D16] dark:text-[#F8FAFC] whitespace-nowrap shrink-0 transition-colors hover:border-[#1D4ED8] dark:hover:border-[#3B82F6]"
                         >
-                          <FolderGit2 className="h-3.5 w-3.5 text-[#7E22CE] dark:text-[#C4A1FF]" aria-hidden="true" />
+                          <FolderGit2 className="h-3.5 w-3.5 text-[#1D4ED8] dark:text-[#60A5FA]" aria-hidden="true" />
                           <span>GitHub</span>
                         </a>
                       )}

@@ -16,14 +16,14 @@ Personal portfolio for **PixelAayush** — Web Developer, FlaggerHost Founder, C
 npm install
 ```
 
-2. (Optional) Configure environment variables in `.env` based on `.env.example` if you want live email delivery via Resend:
+2. Configure email delivery in `.env` (or AI Studio **Secrets**) using any of the supported providers from `.env.example`:
 
-```env
-RESEND_API_KEY="your_resend_api_key"
-CONTACT_TO_EMAIL="your_receiving_email@example.com"
-```
+- **Gmail SMTP (recommended for quick setup):** set `GMAIL_USER` and `GMAIL_APP_PASSWORD` (Google Account -> Security -> App Passwords).
+- **Resend API:** set `RESEND_API_KEY` and `CONTACT_TO_EMAIL`.
+- **Custom SMTP:** set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, and `SMTP_PASS`.
+- **Optional Discord notification:** set `DISCORD_WEBHOOK_URL`.
 
-When `RESEND_API_KEY` and `CONTACT_TO_EMAIL` are not set, the contact form still validates inputs securely on the server and honestly informs visitors without pretending an email was sent, offering a copy-draft and `mailto:` fallback.
+When no server mail credentials are configured yet, the contact form validates inputs securely on the server and offers direct **Compose in Gmail**, **Open Email App**, and **Copy Message** actions.
 
 3. Start the development server on `http://localhost:3000`:
 
